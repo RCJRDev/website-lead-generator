@@ -1,0 +1,6 @@
+serpapi
+google-search-results
+python-dotenv
+requests
+beautifulsoup4
+openpyxl  # optional, for Excel export
